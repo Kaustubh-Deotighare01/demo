@@ -1,0 +1,7 @@
+{
+  "name": "Fields Group - Field Service Pro",
+  "description": "A modern field service and employee management application for lead generation, service reports, and attendance tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
